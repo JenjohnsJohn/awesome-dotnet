@@ -1,0 +1,18 @@
+[
+  {
+    "name": "learn.microsoft.com/dotnet",
+    "url": "https://learn.microsoft.com/dotnet/"
+  },
+  {
+    "name": "learn.microsoft.com/aspnet/core",
+    "url": "https://learn.microsoft.com/aspnet/core/"
+  },
+  {
+    "name": "learn.microsoft.com/ef/core",
+    "url": "https://learn.microsoft.com/ef/core/"
+  },
+  {
+    "name": "xunit.net",
+    "url": "https://xunit.net/"
+  }
+]
